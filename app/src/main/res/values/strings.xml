@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Aplikasi Stunting</string>
+
+    <string name="stunting_content">
+        Stunting adalah kondisi gagal tumbuh pada anak balita akibat dari kekurangan gizi kronis sehingga anak terlalu pendek untuk usianya. Kekurangan gizi terjadi sejak bayi dalam kandungan dan pada masa awal setelah bayi lahir, akan tetapi kondisi stunting baru nampak setelah bayi berusia 2 tahun.\n\nMenurut UNICEF, stunting didefinisikan sebagai persentase anak-anak usia 0 sampai 59 bulan, dengan tinggi di bawah minus (stunting sedang dan berat) dan minus tiga (stunting kronis) diukur dari standar pertumbuhan anak keluaran WHO.\n\nDampak stunting tidak hanya pada aspek fisik yang lebih pendek saja, tetapi juga pada aspek kecerdasan, produktivitas, dan prestasi. Anak yang mengalami stunting memiliki kemampuan kognitif yang lebih rendah, prestasi belajar rendah, dan berisiko tinggi menderita penyakit tidak menular di masa dewasa.
+    </string>
+
+    <string name="penyebab_content">
+        Penyebab stunting bersifat multifaktorial, tidak hanya disebabkan oleh satu faktor saja. Berikut adalah faktor-faktor penyebab stunting:\n1. Praktik Pengasuhan yang Kurang Baik\nKurangnya pengetahuan ibu tentang kesehatan dan gizi sebelum serta selama kehamilan, terbatasnya akses layanan kesehatan seperti pemeriksaan kehamilan (ANC) dan perawatan pascamelahirkan, serta kurangnya stimulasi dan pembelajaran dini bagi anak.\n2. Kurangnya Akses Air Bersih dan Sanitasi\nKondisi sanitasi yang buruk, keterbatasan akses air bersih, dan lingkungan yang tidak higienis sehingga meningkatkan risiko penyakit infeksi.\n3. Terbatasnya Akses Makanan Bergizi\nKeterbatasan akses rumah tangga terhadap makanan bergizi, rendahnya keragaman pangan yang dikonsumsi, serta asupan makanan yang tidak memenuhi kebutuhan gizi anak.\n\nUpaya pencegahan stunting perlu dilakukan sejak masa kehamilan hingga anak berusia 2 tahun, yang dikenal sebagai 1000 Hari Pertama Kehidupan (HPK).
+    </string>
+
+    <string name="dampak_content">
+        Dampak stunting sangat berbahaya bagi masa depan anak dan bangsa. Berikut adalah dampak-dampak yang dapat ditimbulkan:\n1. Dampak Jangka Pendek:\nGangguan perkembangan otak, gangguan pertumbuhan fisik, gangguan metabolisme dalam tubuh, dan sistem imun yang lemah\n2. Dampak Jangka Panjang:\nMenurunnya kemampuan kognitif dan prestasi belajar, menurunnya kekebalan tubuh sehingga mudah sakit, risiko tinggi munculnya penyakit metabolik seperti diabetes, obesitas, penyakit jantung, menurunnya kesehatan reproduksi dan produktivitas dan kapasitas kerja yang tidak optimal.\n3. Dampak Ekonomi:\nKerugian ekonomi diperkirakan 2-3% dari Produk Domestik Bruto (PDB), penghasilan yang rendah di masa dewasa, dan kualitas sumber daya manusia yang rendah.\n\nOleh karena itu, pencegahan stunting sangat penting untuk dilakukan sedini mungkin.
+    </string>
+
+</resources>

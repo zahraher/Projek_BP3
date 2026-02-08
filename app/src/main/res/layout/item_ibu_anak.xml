@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/ivAnak"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/img"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvNamaAnak"
+            style="@style/FontPoppinsBold"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Aisyah Putri"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toStartOf="@+id/tvStatus"
+            app:layout_constraintStart_toEndOf="@+id/ivAnak"
+            app:layout_constraintTop_toTopOf="@id/ivAnak" />
+
+        <TextView
+            android:id="@+id/tvNamaIbu"
+            style="@style/FontPoppinsRegular"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Ibu Siti"
+            app:layout_constraintStart_toStartOf="@id/tvNamaAnak"
+            app:layout_constraintTop_toBottomOf="@id/tvNamaAnak" />
+
+        <TextView
+            android:id="@+id/tvUsia"
+            style="@style/FontPoppinsRegular"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Usia: 24 bulan"
+            app:layout_constraintStart_toStartOf="@id/tvNamaIbu"
+            app:layout_constraintTop_toBottomOf="@id/tvNamaIbu" />
+
+        <TextView
+            android:id="@+id/tvTanggal"
+            style="@style/FontPoppinsRegular"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Terakhir posyandu: 15 Des 2025"
+            app:layout_constraintStart_toStartOf="@id/tvUsia"
+            app:layout_constraintTop_toBottomOf="@id/tvUsia" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            style="@style/FontPoppinsMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_status_normal"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="2dp"
+            android:text="normal"
+            android:textColor="@color/white"
+            android:textSize="10sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

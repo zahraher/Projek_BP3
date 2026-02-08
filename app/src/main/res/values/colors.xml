@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#1E88E5</color>
+    <color name="green">#09A8B8</color>
+    <color name="light_green">#17EA1E</color>
+    <color name="light_green_10">#1A17EA1E</color>
+    <color name="grey">#696667</color>
+    <color name="light_grey">#F1E9E9</color>
+    <color name="orange">#FF850B</color>
+    <color name="red">#FA0808</color>
+
+    <!-- Warna untuk Kategori Artikel -->
+    <color name="light_orange_bg">#FFF3E0</color>
+    <color name="dark_yellow_text">#FFC107</color>
+    <color name="light_yellow_bg">#FFFDE7</color>
+    <color name="light_red_bg">#FFEBEE</color>
+
+</resources>

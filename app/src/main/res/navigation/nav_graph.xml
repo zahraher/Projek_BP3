@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.bp3.myapplication.ui.splash.SplashFragment">
+        <action
+            android:id="@+id/action_splash_to_onboarding1"
+            app:destination="@id/onboarding1Fragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboarding1Fragment"
+        android:name="com.bp3.myapplication.ui.onboarding.Onboarding1Fragment">
+        <action
+            app:destination="@id/onboarding2Fragment"
+            android:id="@+id/action_next"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboarding2Fragment"
+        android:name="com.bp3.myapplication.ui.onboarding.Onboarding2Fragment">
+        <action
+            app:destination="@id/onboarding3Fragment"
+            android:id="@+id/action_next"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/onboarding3Fragment"
+        android:name="com.bp3.myapplication.ui.onboarding.Onboarding3Fragment">
+        <action
+            app:destination="@id/loginFragment"
+            android:id="@+id/action_finish"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.bp3.myapplication.ui.auth.LoginFragment">
+        <action
+            app:destination="@id/dashboardFragment"
+            android:id="@+id/action_login"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.bp3.myapplication.ui.dashboard.DashboardFragment"/>
+</navigation>
